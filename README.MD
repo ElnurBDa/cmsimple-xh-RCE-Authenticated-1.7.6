@@ -39,3 +39,9 @@ fclose($fileHandle);
 You can get RCE with easier steps, this payload is for uploading a php file and not breaking the CMS.
 
 It is okay to have RCE if you are an Admin in only user CMS. So not that critical.
+
+---
+
+## ⚠️ Disclaimer
+
+This project is provided for **authorized security testing and educational purposes only**. Use it only against systems you own or have explicit written permission to test. The author accepts no liability for misuse.
